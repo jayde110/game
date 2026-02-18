@@ -1,33 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Logical Healthy Plate Game 🍎🥦</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<img id="schoolLogo" src="logo.png" alt="Rophine Group of Schools Logo">
+<html>
+    <head>
+        <style>
+            body{text-align: center;font-family:Arial ;}
+            .circle{
+        width:100px;height:100px;
+        background: yellow;
+        border-radius: 50%;
+        margin: 20px auto;
+            }
+        .button{
+            padding:10px 20px ;
+            font-size: 18px;
+            background: orange;
+            border: none;
+            border-radius: 10px;
+        }
+        .btn{
+            padding:10px 20px ;
+            font-size: 18px;
+            background: pink;
+            border: none;
+            border-radius: 10px;
+        }        
+           
+        </style>
+    </head>
+    <body>
+        <h2>Hello Kids</h2>
+        <div class="circle"></div>
+        <button  onclick="alert('Great job!')">
+            Click Me
+        </button>
+        <button class="btn"  onclick="alert('Great job!')">
+            Click Me
+        </button>
 
-<h1>Logical Healthy Plate Game 🍎🥦</h1>
-<p>Click foods to match the target plate before time runs out!</p>
-
-<div id="goal">Goal: </div>
-<div id="gameContainer"></div>
-
-<div id="message"></div>
-<div id="score">Score: 0</div>
-<div id="level">Level: 1</div>
-<div id="timer">Time: 30s</div>
-<button id="playAgain">Play Again 🎮</button>
-
-<!-- Sounds -->
-<audio id="correctSound">
-    <source src="https://assets.mixkit.co/sfx/preview/mixkit-arcade-game-click-coin-207.wav" type="audio/mpeg">
-</audio>
-<audio id="wrongSound">
-    <source src="https://www.soundjay.com/button/beep-07.mp3" type="audio/mpeg">
-</audio>
-
-<script src="script.js"></script>
-</body>
+    </body>
 </html>
